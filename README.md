@@ -6,4 +6,4 @@ Workflow "Dang bai hang ngay unitrux.vn" của repo web kéo file mới từ đ�
 - Tên file: `YYYY-MM-DD-<ten>.json`, nội dung là danh sách bài (mỗi bài có slug, publishedAt, content).
 - File trùng tên với file đã có trên repo web thì bị bỏ qua; file sai định dạng cũng bị bỏ qua.
 - Không xóa hay sửa file đã đẩy: muốn đổi thì đẩy file tên mới.
-- `anh/<slug>/`: ảnh minh họa trong bài (WebP 1200x675). Bài gọi ảnh qua https://cdn.jsdelivr.net/gh/admincreu/unitrux-bai-cho-dang@main/anh/<slug>/<ten>.webp. Không xóa ảnh đã dùng.
+- `anh/<slug>/`: ảnh minh họa trong bài (WebP 1200x675). Bài gọi ảnh qua https://raw.githubusercontent.com/admincreu/unitrux-bai-cho-dang/main/anh/<slug>/<ten>.webp. Không xóa ảnh đã dùng.
